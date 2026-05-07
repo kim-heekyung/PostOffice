@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>PostOffice</title>
+	<meta name="description" content="설명">
+	<meta name="keywords" content="키워드1, 키워드2">
+	<meta property="og:image" content="">
+	<meta name="viewport" content="width=device-width, user-scalable=no">
+	<link rel="stylesheet" href="style.css">
+	<link rel="icon" type="image/png" href="">
+
+</head>
+
+	<body class="dark">
+
+	<div class="top-left-tools">
+	  <a href="https://your-blog-link.com"
+		 target="_blank"
+		 class="icon-btn">
+		<img src="qna_button.png" alt="">
+	  </a>
+	</div>
+
+	<div class="top-right-tools">
+	  <button type="button" id="lightBtn">
+		<img src="lamp_button.png" alt="">
+	  </button>
+	</div>
+
+	<div class="bottom-right-tools">
+	  <a href="https://www.instagram.com/hee.goo.me"
+		 target="_blank"
+		 class="icon-btn">
+		 <img src="sns_button.png" alt="">
+	  </a>
+	</div>
+
+	<main class="letter-wrap">
+
+	  <form class="letter-form"
+	  		action="https://formspree.io/f/xpqblgyn"
+  			method="POST"
+  			enctype="multipart/form-data">
+
+  			<input type="hidden" name="_subject" value="PostOffice에서 새 편지가 도착했습니다">
+
+	    
+			<div class="letter-pages">
+
+			  <div class="left-writing">
+				  <img src="text_sample.png" alt="">
+			  </div>
+
+			  <div class="right-side">
+
+			    <div class="letter-paper right-paper" id="letterPaper">
+			      <textarea
+					  name="message"
+					  placeholder="쓰는 곳"
+					  spellcheck="false"
+					  autocomplete="off"
+					  autocorrect="off"
+					  autocapitalize="off"></textarea>
+			    </div>
+
+				    <div class="bottom-tools">		    	
+
+				      <button type="submit" class="send-image-btn">
+						 <img src="send_button.png" alt="">
+					  </button>
+
+				    </div>
+
+			  </div>
+
+			</div>
+
+	  </form>
+	</main>
+
+	<script>
+	  const lightBtn = document.getElementById("lightBtn");
+	  
+
+	  lightBtn.addEventListener("click", () => {
+	    document.body.classList.toggle("dark");
+	  });
+
+	</script>
+
+
+</body>
+</html>

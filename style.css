@@ -1,0 +1,302 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0px;
+  min-height: 100vh;
+  background: #b4b4b4;
+  color: #2f2923;
+  font-family: serif;
+  transition: background 0.4s, color 0.4s;
+}
+
+body.dark {
+  background: #000000;
+  color: #f5eee5;
+}
+
+.top-left-tools {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+}
+
+.top-right-tools {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+}
+
+.bottom-right-tools {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+}
+
+.icon-btn,
+#lightBtn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.icon-btn {
+  text-decoration: none;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.icon-btn img {
+  width: 42px;
+
+  display: block;
+}
+
+body.dark .icon-btn {
+  color: #e8dfd3;
+}
+
+.icon-btn:hover,
+#lightBtn:hover {
+  opacity: 1;
+}
+
+#lightBtn img {
+  width: 42px;
+  display: block;
+}
+
+.letter-wrap {
+  max-width: 1500px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  margin-bottom: 12px;
+  font-size: 32px;
+  font-weight: normal;
+}
+
+.intro {
+  margin-bottom: 32px;
+  line-height: 1.7;
+}
+
+.letter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+input,
+textarea {
+  width: 100%;
+  border: 1px solid #c8b8a6;
+  padding: 14px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+
+.letter-pages {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.letter-paper {
+  width: 600px;
+  height: 780px;
+
+  position: relative;
+
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.left-writing img,
+.image-upload img,
+.send-image-btn img,
+#lightBtn img,
+.icon-btn img {
+  filter: brightness(0) saturate(100%) invert(16%) sepia(8%) saturate(594%) hue-rotate(348deg) brightness(92%) contrast(88%);
+}
+
+body.dark .left-writing img,
+body.dark .image-upload img,
+body.dark .send-image-btn img,
+body.dark #lightBtn img,
+body.dark .icon-btn img {
+  filter:
+    brightness(0)
+    saturate(100%)
+    invert(92%)
+    sepia(18%)
+    saturate(250%)
+    hue-rotate(340deg)
+    brightness(102%)
+    contrast(92%);
+}
+
+
+.left-writing {
+  width: 420px;
+  padding-top: 140px;
+}
+
+.left-writing img {
+  width: 85%;
+  display: block;
+  margin: 0 auto;
+  opacity: 0.9;
+}
+
+.right-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.right-paper::before
+
+.right-paper {
+  position: relative;
+}
+
+.right-paper::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  /*background-image: url("layout_sample.png");*/
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  filter: saturate(0.5) brightness(0.85);
+
+  z-index: 0;
+}
+
+.right-paper textarea {
+  z-index: 1;
+}
+
+
+.letter-paper {
+  width: 600px;
+  height: 780px;
+
+  position: relative;
+  z-index: 1;
+
+  background-size: 75%;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  background-image: url("layout_sample.png");
+}
+
+.letter-paper textarea {
+  position: absolute;
+
+  top: 110px;
+  left: 95px;
+
+  width: 410px;
+  height: 550px;
+
+  border: none;
+  background: transparent;
+
+  resize: none;
+  outline: none;
+
+  line-height: 1.5;
+  font-size: 14px;
+  font-family: inherit;
+  color: #4a4038;
+}
+
+body.dark .letter-paper textarea {
+  color: #f5eee5;
+}
+
+.letter-paper textarea:focus {
+  outline: none;
+}
+
+.bottom-tools {
+  margin-top: -80px;
+  width: 420px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+  z-index: 10;
+}
+
+.send-image-btn {
+  width: auto;
+  height: auto;
+
+  background: none;
+  border: none;
+  padding: 0;
+
+  cursor: pointer;
+}
+
+.send-image-btn img {
+  width: 140px;
+  display: block;
+}
+
+.send-image-btn img:hover {
+  opacity: 0.6;
+}
+
+.reply-input {
+  width: 420px;
+  padding: 10px 14px;
+  font-size: 14px;
+}
+
+.letter-paper textarea::placeholder {
+  color: rgba(74, 64, 56, 0.35);
+}
+
+body.dark .letter-paper textarea::placeholder {
+  color: rgba(245, 238, 229, 0.35);
+}
+
+
+@media screen and (max-width: 704px) {
+  body {
+    margin: 14px;
+  }
+
+  .letter-wrap {
+    margin-top: 80px;
+  }
+
+  .letter-paper {
+    padding: 20px;
+  }
+}
+
