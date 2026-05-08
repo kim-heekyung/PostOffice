@@ -80,11 +80,7 @@ body.dark .icon-btn {
   padding: 0 20px;
 }
 
-h1 {
-  margin-bottom: 12px;
-  font-size: 32px;
-  font-weight: normal;
-}
+
 
 .intro {
   margin-bottom: 32px;
@@ -105,7 +101,6 @@ textarea {
   font-size: 14px;
   font-family: inherit;
 }
-
 
 .letter-pages {
   display: flex;
@@ -288,15 +283,67 @@ body.dark .letter-paper textarea::placeholder {
 
 @media screen and (max-width: 704px) {
   body {
-    margin: 14px;
+    margin: 0;
   }
 
   .letter-wrap {
-    margin-top: 80px;
+    margin: 70px auto 80px;
+    padding: 0 16px;
+  }
+
+  .letter-pages {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .left-writing {
+    width: 90vw;
+    padding-top: 50px;
+  }
+
+  .left-writing img {
+    width: 70%;
+    margin: 0 auto;
+  }
+
+  .right-side {
+    width: 100%;
   }
 
   .letter-paper {
-    padding: 20px;
+    width: 90vw;
+    height: 120vw;
+    /*padding: 0;*/
+    height: 105vw;
+  }
+
+  .letter-paper textarea {
+    top: 14vw;
+    left: 14vw;
+
+    width: 62vw;
+    height: 78vw;
+
+    font-size: 12px;
+  }
+
+  .send-image-btn img {
+  	margin-top: 30px;
+  	width: 90px;
+  }
+
+  .bottom-tools {
+    width: 90vw;
+    margin-top: -8vw;
+  }
+
+  .bottom-right-tools {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 9999;
   }
 }
+
 
